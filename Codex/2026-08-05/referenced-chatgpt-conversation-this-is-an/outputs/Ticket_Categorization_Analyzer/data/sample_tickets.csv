@@ -1,0 +1,8 @@
+Ticket Number,Short Description,Description,Assignment Group,Created Date,State
+INC001001,User forgot password,Please reset my Windows password,Service Desk,2026-07-01,Resolved
+INC001002,VPN is not connecting,GlobalProtect remote access fails after login,Network Support,2026-07-02,Resolved
+INC001003,Install Visio,Please install Microsoft Visio on my laptop,Desktop Support,2026-07-03,Open
+INC001004,Outlook mailbox issue,Email is not synchronising in Outlook,Messaging Team,2026-07-05,Resolved
+INC001005,WiFi drops frequently,Office wifi network disconnects every few minutes,Network Support,2026-07-06,Open
+INC001006,Request access to Finance folder,Need permission for shared drive Finance,Access Management,2026-07-07,Resolved
+INC001007,Monitor flickering,External monitor flickers while connected to laptop,Desktop Support,2026-07-08,Open
